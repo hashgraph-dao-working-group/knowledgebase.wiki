@@ -12,7 +12,7 @@ _We are a professional group composed of projects and companies in the community
 
 * [Meeting Minutes](https://www.github.com/hashgraph-dao-working-group)
 
-* [Resolutions](https://www.github.com/hashgraph-dao-working-group)
+* [Resolutions](https://github.com/hashgraph-dao-working-group/knowledgebase/wiki/Resolutions)
 
 * [Open Issues](https://github.com/hashgraph-dao-working-group/knowledgebase/issues)
 

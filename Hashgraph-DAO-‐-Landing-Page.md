@@ -22,7 +22,7 @@ _We are a professional group composed of projects and companies in the community
 
 * [Committees](https://github.com/hashgraph-dao-working-group/knowledgebase/wiki/Committees)
 
-* [Members](https://www.github.com/hashgraph-dao-working-group)
+* [Members](https://github.com/hashgraph-dao-working-group/knowledgebase/wiki/Members)
 
 * [Join the Working Group](https://www.github.com/hashgraph-dao-working-group)
 

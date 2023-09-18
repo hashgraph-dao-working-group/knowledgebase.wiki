@@ -24,12 +24,12 @@ _We are a professional group composed of projects and companies in the community
 
 * [Members](https://github.com/hashgraph-dao-working-group/knowledgebase/wiki/Members)
 
-* [Join the Working Group](https://www.github.com/hashgraph-dao-working-group)
+* [Join the Working Group](https://github.com/hashgraph-dao-working-group/knowledgebase/wiki/Join-the-Working-Group)
 
 ## Information
 
 * [Introduction to DAOs](https://github.com/hashgraph-dao-working-group/knowledgebase/wiki/Introduction-to-DAOs)
 
-* [Technical Resources for DAOs on Hedera](https://www.github.com/hashgraph-dao-working-group)
+* [Technical Resources for DAOs on Hedera](https://github.com/hashgraph-dao-working-group/knowledgebase/wiki/Technical-Resources)
 
 * [FAQ](https://www.github.com/hashgraph-dao-working-group)

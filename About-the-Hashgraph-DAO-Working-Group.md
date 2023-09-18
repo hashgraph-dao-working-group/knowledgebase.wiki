@@ -1,6 +1,6 @@
-# About the Hashgraph DAO Workgroup
+# About the Hashgraph DAO Working Group
 
-![HashGraph DAO Workgroup](https://miro.medium.com/v2/resize:fit:720/format:webp/1*gxouKX3sHYWd_9lQ49QRfA.png)
+![HashGraph DAO Working Group](https://miro.medium.com/v2/resize:fit:720/format:webp/1*gxouKX3sHYWd_9lQ49QRfA.png)
 
 Decentralized Autonomous Organizations, or DAOs, are a type of organization with no central authority. Using Hedera Hashgraph as a technological foundation, our group aims to usher in a new era of innovation for the broader DAO ecosystem.
 

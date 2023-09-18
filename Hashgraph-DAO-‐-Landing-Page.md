@@ -33,5 +33,3 @@ _We are a professional group composed of projects and companies in the community
 * [Introduction to DAOs](https://github.com/hashgraph-dao-working-group/knowledgebase/wiki/Introduction-to-DAOs)
 
 * [Technical Resources for DAOs on Hedera](https://github.com/hashgraph-dao-working-group/knowledgebase/wiki/Technical-Resources)
-
-* [FAQ](https://www.github.com/hashgraph-dao-working-group)

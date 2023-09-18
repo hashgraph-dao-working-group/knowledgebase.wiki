@@ -1,0 +1,14 @@
+# Meetings
+
+## 1. Monthly Teleconference Meetings
+
+The working group meets monthly on the last Tuesday of each month. Meetings are recorded and published publicly, with rough meeting minutes recorded in a google document. Meetings have a loose structure where workgroup members are encouraged to discuss DAO related topics across the Web3 space. Each workgroup committee updates the workgroup on ongoing initiatives, as well as bringing forth any issues or current topics relevant to the group.
+
+Meetings are open to members of the workgroup. Special guests may also be invited on a case by case basis.
+
+_Platform:_ Google Meet
+_Meeting Time:_ 5PM UTC / 10AM-11AM PST / 1PM-2PM EST.
+
+## 2. Workgroup Slack Chat
+
+Outside of meetings, the workgroup slack chat is used for members to communicate and collaborate asynchronously.

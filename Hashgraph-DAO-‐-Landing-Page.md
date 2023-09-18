@@ -6,6 +6,8 @@ _We are a professional group composed of projects and companies in the community
 
 [Introduction to the Hashgraph Workgroup](https://github.com/hashgraph-dao-working-group/knowledgebase/wiki/About-the-Hashgraph-DAO-Workgroup)
 
+[Hashgraph DAO Working Group Twitter](https://twitter.com/HashgraphDAO)
+
 ## DAO Operations
 
 * [Meetings](https://github.com/hashgraph-dao-working-group/knowledgebase/wiki/Meetings)

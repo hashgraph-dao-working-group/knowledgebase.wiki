@@ -8,9 +8,6 @@ In a broad sense, DAO means Decentralized Autonomous Organization. A DAO is a bl
 people to coordinate and govern themselves mediated by a set of self-executing rules deployed on a public blockchain,
 and whose governance is decentralized (i.e., independent of central control).
 
-### Further references
-
-Other references from https://policyreview.info/glossary/DAO
 
 - DAOs enable people to coordinate and self-govern themselves online. Although no mention is made as to the minimum size
   of the group, the term “organization” is generally understood to refer to an entity comprising multiple people acting
@@ -101,4 +98,10 @@ There are a few ways that DAOs can be governed. The most common are:
 - Decentralized Organizations
 - Decentralized Autonomous Organizations
 - Decentralized Autonomous
-  Corporations : [(link)](https://blog.ethereum.org/2014/05/06/daos-dacs-das-and-more-an-incomplete-terminology-guide)
+  Corporations 
+
+## Links
+
+[Internet Policy - Decentralized Autonomous Organizations](https://policyreview.info/glossary/DAO)
+
+[Ethereum.Org - Incomplete DAO terminology guide](https://blog.ethereum.org/2014/05/06/daos-dacs-das-and-more-an-incomplete-terminology-guide)

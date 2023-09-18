@@ -18,7 +18,7 @@ _We are a professional group composed of projects and companies in the community
 
 ## Group Details
 
-* [Information for New Members](https://www.github.com/hashgraph-dao-working-group)
+* [Information for New Members](https://github.com/hashgraph-dao-working-group/knowledgebase/wiki/Information-for-New-Members)
 
 * [Committees](https://www.github.com/hashgraph-dao-working-group)
 

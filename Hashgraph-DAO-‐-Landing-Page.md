@@ -8,7 +8,7 @@ _We are a professional group composed of projects and companies in the community
 
 ## DAO Operations
 
-* [Meetings](https://www.github.com/hashgraph-dao-working-group)
+* [Meetings](https://github.com/hashgraph-dao-working-group/knowledgebase/wiki/Meetings)
 
 * [Meeting Minutes](https://www.github.com/hashgraph-dao-working-group)
 

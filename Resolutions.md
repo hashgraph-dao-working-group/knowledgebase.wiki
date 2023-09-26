@@ -1,5 +1,10 @@
 # List of Working Group Resolutions
 
+### 2023-SEP-26 - Meeting #25
+
+1. WG to open a vote for whether to make meeting minutes and recordings public or private to the group.
+2. WG to explore other voting platforms on Hedera in addition to Patches' voting platform, for conducting WG votes.
+
 ### 2023-AUG-29 - Meeting #24
 
 1. PASSED (4-1) - WG to start conducting public and recorded meetings on social platforms to raise awareness and engage with the community. [Vote conducted via NFT Membership votes](https://www.turtlemoon.io/voting)

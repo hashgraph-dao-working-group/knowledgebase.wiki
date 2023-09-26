@@ -8,7 +8,7 @@ We will be adding more content as we go and encourage you to contribute to this 
 
 _We are a professional group composed of projects and companies in the community that are invested in thdevelopment of DAO’s. Our collective focus is helping the DAO ecosystem on Hedera thrive through the creation of infrastructure, tooling, standards and educational material, and provide a productive forum for community collaboration._
 
-[Introduction to the Hashgraph Workgroup](https://github.com/hashgraph-dao-working-group/knowledgebase/wiki/About-the-Hashgraph-DAO-Workgroup)
+[Introduction to the Hashgraph Workgroup](https://github.com/hashgraph-dao-working-group/knowledgebase/wiki/About-the-Hashgraph-DAO-Working-Group)
 
 [Hashgraph DAO Working Group Twitter](https://twitter.com/HashgraphDAO)
 

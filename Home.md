@@ -1,6 +1,8 @@
 # Hashgraph DAO Workgroup
 
-![Hashgraph DAO Workgroup Logo](https://miro.medium.com/v2/resize:fill:88:88/1*zzpj4Xi3JrwKCqVZFiQKzg.png)Welcome to the Hedera DAO knowledgebase. This is a community-driven resource for all things related to the Hedera DAO.
+![Hashgraph DAO Workgroup Logo](https://miro.medium.com/v2/resize:fill:88:88/1*zzpj4Xi3JrwKCqVZFiQKzg.png)
+
+Welcome to the Hedera DAO knowledgebase. This is a community-driven resource for all things related to the Hedera DAO.
 
 We will be adding more content as we go and encourage you to contribute to this knowledgebase.
 
@@ -40,25 +42,3 @@ _We are a professional group composed of projects and companies in the community
 
 We are looking for people to contribute and help us build out the DAO framework on Hedera. If you are interested in
 helping us please reach out to us.
-
-## Where we are currently
-
-TODO
-
-## Our Roadmap
-
-TODO
-
-## Our Plans
-
-TODO
-
-## Get Involved
-
-TODO
-We have a DAO working group meeting every 2 weeks. If you are interested in joining please reach out to us.
-
-## See our very own DAO
-
-TODO
-Link to our DAO

@@ -1,5 +1,9 @@
 # List of Working Group Resolutions
 
+### 2023-OCT-31 - Meeting #26
+
+1. Fully audited, complete DAO platform demo'd by a member of the group. To be publicly announced in the future.
+
 ### 2023-SEP-26 - Meeting #25
 
 1. WG to open a vote for whether to make meeting minutes and recordings public or private to the group.
